@@ -43,3 +43,7 @@ For the sample data, the answer is **USB-C Laptop Dock**.
 The screenshot shows the sample orders in PostgreSQL and a Postman request to the RAG endpoint. The question asks which product Jordan Lee ordered, and the application responds with **USB-C Laptop Dock** using the retrieved order record.
 
 ![PostgreSQL sample orders and a successful RAG query in Postman](docs/images/rag-query-demo.png)
+
+## Development assistance
+
+GitHub Copilot was used to assist with checking the project into GitHub and resolving code issues during development.
