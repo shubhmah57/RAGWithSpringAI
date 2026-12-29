@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: demorag
+  docker:
+    compose:
+      stop:
+        command: down
+  ai:
+    openai:
+      api-key: ${OPEN_ROUTER_KEY}
+      base-url: https://openrouter.ai/api
+      chat:
+        options:
+          model: openrouter/free
+      embedding:
+        options:
+          model: openai/text-embedding-3-small
+    vectorstore:
+      qdrant:
+        initialize-schema: true
+        host: localhost
+        port: 6334
+        collection-name: demo-rag-orders
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/orderdb}
+    username: ${SPRING_DATASOURCE_USERNAME:raguser}
+    password: ${SPRING_DATASOURCE_PASSWORD:ragpassword}
+    driver-class-name: org.postgresql.Driver
+  sql:
+    init:
+      mode: always
+app:
+  rag:
+    ingestion-source: orders
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: DEBUG

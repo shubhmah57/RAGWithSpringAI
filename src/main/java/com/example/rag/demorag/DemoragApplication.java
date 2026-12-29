@@ -1,0 +1,13 @@
+package com.example.rag.demorag;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class DemoragApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(DemoragApplication.class, args);
+	}
+
+}
